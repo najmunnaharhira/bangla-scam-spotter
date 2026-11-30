@@ -2,7 +2,6 @@ import * as React from "react";
 import { Link, useLocation, useMatchRoute } from "@tanstack/react-router";
 import { LogIn, LogOut, Menu, ShieldCheck, X } from "lucide-react";
 
-import { BuildathonSticker } from "@/components/buildathon-sticker";
 import { useAuth } from "@/components/auth-provider";
 import { supabase } from "@/integrations/supabase/client";
 import { useLanguage } from "@/components/language-provider";
@@ -69,9 +68,6 @@ export function SiteHeader() {
           </span>
           <span className="hidden text-base font-bold tracking-tight sm:inline">ScamShield BD</span>
         </Link>
-
-        {/* Official buildathon sticker — visible on every page, desktop and mobile */}
-        <BuildathonSticker />
 
         <nav aria-label={t("nav.mainLabel")} className="ml-auto hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => (
